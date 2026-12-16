@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "scope": "Week 2 / Day 1 setup and implementation check only",
+  "environment": {
+    "python": "3.13.7",
+    "system": "Windows",
+    "pytorch": "2.8.0+cpu",
+    "deepxde": "1.15.1",
+    "backend": "pytorch",
+    "device": "cpu",
+    "dtype": "float64"
+  },
+  "problem": {
+    "geometry": "unit cube",
+    "input_order": [
+      "x",
+      "y",
+      "z",
+      "t"
+    ],
+    "raw_time_range": [
+      0.0,
+      10.0
+    ],
+    "coordinate_units": "normalized synthetic simulation units, not calibrated SI units",
+    "alpha": 0.05,
+    "output": "u = (temperature - offset) / scale",
+    "temperature_offset": 300.0,
+    "temperature_scale": 100.0
+  },
+  "reference_operator": {
+    "points": 512,
+    "max_abs_residual": 2.7907363919776884e-16,
+    "rms_residual": 1.7625525025536547e-17,
+    "torch_vs_deepxde_max_abs_difference": 0.0,
+    "negative_control_expected_residual": 0.01,
+    "negative_control_max_abs_error": 2.7755575615628914e-16,
+    "initial_max_abs_error_u": 0.0,
+    "boundary_max_abs_error_u": 5.420672921082711e-17,
+    "tolerance": 1e-10,
+    "meaning": "Tests the analytical reference and derivative implementation, not a trained PINN."
+  },
+  "tiny_training": {
+    "iterations": 10,
+    "architecture": [
+      4,
+      16,
+      16,
+      1
+    ],
+    "requested_interior_points": 32,
+    "requested_boundary_points": 12,
+    "requested_initial_points": 16,
+    "final_training_losses_pde_boundary_initial": [
+      0.0007344768472964151,
+      0.047425412785967576,
+      0.08421665017595764
+    ],
+    "max_parameter_change": 0.010145408795365445,
+    "meaning": "Finite optimization and derivative checks only; no independent accuracy evaluation."
+  }
+}

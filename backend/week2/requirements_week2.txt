@@ -1,0 +1,4 @@
+# Add to the SAME Python environment that ran Week 1 successfully.
+# PyTorch 2.0+ is a prerequisite; the user already has torch 2.8.0+cpu.
+# The intentionally small Day 1 check runs on the CPU.
+deepxde==1.15.1
