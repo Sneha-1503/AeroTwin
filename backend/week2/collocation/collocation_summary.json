@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "seed": 2026,
+  "numpy_version": "2.3.3",
+  "geometry": "unit cube; not blade geometry",
+  "coordinate_order": [
+    "x",
+    "y",
+    "z",
+    "t"
+  ],
+  "coordinate_units": "normalized synthetic simulation units; not calibrated SI units",
+  "spatial_range": [
+    0,
+    1
+  ],
+  "time_range": [
+    0,
+    10.0
+  ],
+  "alpha": 0.05,
+  "temperature_normalization": "u = (temperature - 300) / 100",
+  "counts": {
+    "interior": 4000,
+    "boundary": 600,
+    "initial": 600,
+    "training_total": 5200,
+    "reserved_audit": 2000
+  },
+  "boundary_per_face": {
+    "x=0": 100,
+    "x=1": 100,
+    "y=0": 100,
+    "y=1": 100,
+    "z=0": 100,
+    "z=1": 100
+  },
+  "interior_and_boundary_time_sampling": {
+    "full_interval_fraction": 0.5,
+    "full_interval": [
+      0,
+      10.0
+    ],
+    "extra_early_fraction": 0.5,
+    "extra_early_interval": [
+      0,
+      2.0
+    ],
+    "meaning": "Nonuniform sampling intentionally emphasizes early cooling."
+  },
+  "interior_count_t_less_than_2": 2382,
+  "audit_sampling": "Separate random stream, uniform over the space-time domain.",
+  "audit_overlap_with_generated_training_rows": 0,
+  "labels": {
+    "collocation_points.csv": "Coordinates only; PDE loss needs no temperature labels.",
+    "boundary_points.csv": "Prescribed boundary condition T=300, u=0.",
+    "initial_points.csv": "Prescribed initial condition u=sin(pi*x)*sin(pi*y)*sin(pi*z).",
+    "audit_points.csv": "Reserved coordinates only; not for training or model selection."
+  },
+  "limitations": [
+    "Generated coordinates and prescribed conditions are not measured sensor observations.",
+    "No trained model or model accuracy is produced by this script.",
+    "Zero audit overlap is checked against this generation's training rows only.",
+    "Finite-point physics audits cannot establish exact global PDE satisfaction."
+  ]
+}

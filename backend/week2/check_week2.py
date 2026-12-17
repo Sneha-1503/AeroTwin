@@ -219,7 +219,7 @@ def main():
     report_path = output / "day1_check.json"
     report_path.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
 
-    print("\nWEEK 2 - DAY 1 CHECK PASSED")
+    print("\n CHECK PASSED")
     print("Saved:", report_path)
     print("This is a setup check. Full PINN training and evaluation come next.")
 
