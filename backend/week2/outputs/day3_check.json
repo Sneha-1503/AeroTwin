@@ -1,0 +1,82 @@
+{
+  "architecture": [
+    4,
+    64,
+    64,
+    64,
+    1
+  ],
+  "activation": "tanh",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "loss_order": [
+    "physics",
+    "boundary",
+    "initial",
+    "data"
+  ],
+  "loss_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "seed": 42,
+  "counts": {
+    "physics": 4000,
+    "boundary": 600,
+    "initial": 600,
+    "data": 150,
+    "combined_inputs": 5350
+  },
+  "dataset_path": "C:\\Aero twin\\backend\\temperature_data.csv",
+  "observation_source_split": "train",
+  "observation_selection": "75 at t<=2 and 75 at t>2 when available; fill shortages from remaining train rows.",
+  "source_row_index_convention": "Zero-based data-row index, excluding the CSV header.",
+  "geometry": "unit cube",
+  "alpha": 0.05,
+  "raw_time_range": [
+    0,
+    10.0
+  ],
+  "units": "normalized simulation units, not calibrated metres or seconds",
+  "network_output": "u=(T-300)/100",
+  "feature_transform": "raw t divided by 10 inside the graph",
+  "audit_file_loaded": false,
+  "printed_test_loss": "Reuses training points in this setup check; not held-out evaluation.",
+  "status": "PASS",
+  "optimizer_steps": 10,
+  "losses_before": [
+    2.9785604056087323e-05,
+    0.12201697379350662,
+    0.44418656826019287,
+    0.16137230396270752
+  ],
+  "losses_after": [
+    0.00019750668434426188,
+    0.006405799183994532,
+    0.08136427402496338,
+    0.009111744351685047
+  ],
+  "max_parameter_change": 0.010023873299360275,
+  "diagnostic_query": {
+    "x_y_z_t": [
+      0.5,
+      0.5,
+      0.5,
+      2.0
+    ],
+    "predicted_u": 0.07878022640943527,
+    "pde_residual": -0.014100796543061733,
+    "meaning": "Finite-value diagnostic only; not an accuracy or physics-compliance result."
+  },
+  "scope": "PINN setup check only; full training and independent physics audit are pending.",
+  "environment": {
+    "python": "3.13.7",
+    "system": "Windows",
+    "pytorch": "2.8.0+cpu",
+    "deepxde": "1.15.1",
+    "dtype": "float32",
+    "device": "cpu"
+  }
+}
