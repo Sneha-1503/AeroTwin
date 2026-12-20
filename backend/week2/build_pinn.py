@@ -1,14 +1,4 @@
-r"""AeroTwin Week 2 / Day 3: connect the four PINN losses and check training.
 
-Place beside heat_physics.py in C:\Aero twin\backend\week2, then run:
-    python build_pinn.py
-
-Loads the three named Day 2 training CSVs from ./collocation and 150 synthetic
-observations from ../temperature_data.csv with split=train. Audit coordinates
-are never opened. Raw time remains in [0,10]; normalization happens inside the
-network. The ten optimizer steps check implementation, not prediction accuracy.
-No trained-model checkpoint is produced at this stage.
-"""
 
 import os
 os.environ["DDE_BACKEND"] = "pytorch"
@@ -184,7 +174,7 @@ def main():
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
     model, details, observations = build_model(args.base_dir, args.dataset, args.seed)
-    print("AeroTwin - Week 2 / Day 3")
+    print("AeroTwin ")
     for name in LOSS_ORDER:
         print(f"{name.capitalize()} points: {details['counts'][name]}")
     print("Loss order: physics, boundary, initial, data")
