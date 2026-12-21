@@ -5,7 +5,7 @@
   "completed_steps": 3000,
   "maximum_requested_steps": 3000,
   "early_stopped": false,
-  "elapsed_training_seconds": 168.9498867999646,
+  "elapsed_training_seconds": 221.3374548999709,
   "validation": {
     "count": 500,
     "mae_c": 0.5003696115246496,
@@ -740,7 +740,7 @@
     },
     "build_pinn": {
       "file": "C:\\Aero twin\\backend\\week2\\build_pinn.py",
-      "sha256": "1a57b034aeaba7252d72115ec3453dcce7c55a762b1ed333aec5b5b48ee46502"
+      "sha256": "d491edb840e5a2fe58d25c5b0ad4e92404e04d9f227def1f47982161e3036056"
     },
     "train_pinn": {
       "file": "C:\\Aero twin\\backend\\week2\\train_pinn.py",
