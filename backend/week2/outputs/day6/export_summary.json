@@ -1,0 +1,61 @@
+{
+  "status": "EXPORT_FINISHED",
+  "generated_at_utc": "2026-12-22T14:38:19.386735+00:00",
+  "output_file": "C:\\Aero twin\\backend\\week2\\outputs\\day6\\thermal_slice.json",
+  "checkpoint_sha256": "a2ec3ef65576b960f213f2d845b78ce06bb08ed10bccf79baa23d8fb579b7fc8",
+  "audit_report_sha256": "7353ae211f4578e74122a8f2b55c70836aae439c25994c28653ba0c385bc06b4",
+  "recorded_source_sha256": {
+    "dataset": "ee1ce8ba2e2037fb4afe39f8aa3f25c045d91c2a22d46bfe9cdb7cd22a800bcd",
+    "heat_physics": "17e723a47f9038a5d891f02b224354c8a679f44a7082bcb8d3105798579a5613",
+    "build_pinn": "d491edb840e5a2fe58d25c5b0ad4e92404e04d9f227def1f47982161e3036056",
+    "train_pinn": "c87dca8913176ca5e474e71acf06538f5a93e6169c03b2dda6e21d8a4fe3e430",
+    "collocation_points.csv": "a265602067bfd8a921ba8cba657930cd139d6ea32c86587b04c5b47a07c795e2",
+    "boundary_points.csv": "c5e12cb7ced5dd3a9b11cb59aa2b6d50e0a4730d698e62a1a895bccf9243d740",
+    "initial_points.csv": "21c2afc7d8e2f22fad0f5e4d731b42a7b6e53eb4c10ee6a6fc4392fd877103b0"
+  },
+  "point_count": 4225,
+  "nx": 65,
+  "ny": 65,
+  "raw_time": 0.5,
+  "z": 0.5,
+  "summary": {
+    "point_count": 4225,
+    "predicted_min_c": 293.6615712940693,
+    "predicted_max_c": 347.90299236774445,
+    "reference_min_c": 300.0,
+    "reference_max_c": 347.7008804553026,
+    "slice_mae_c": 1.1887569839891856,
+    "slice_rmse_c": 1.7053685616155345,
+    "slice_max_abs_error_c": 7.867345958948135,
+    "below_temperature_range_count": 197,
+    "above_temperature_range_count": 0
+  },
+  "rendering_checks": {
+    "center_index": 2112,
+    "center_coordinates": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "center_predicted_c": 347.7677196264267,
+    "center_reference_c": 347.7008804553026,
+    "center_absolute_error_c": 0.06683917112411564,
+    "point_order": "index = iy * nx + ix",
+    "json_roundtrip_max_abs_difference_c": 0.0
+  },
+  "center_reference_formula_c": 347.7008804553026,
+  "training_called": false,
+  "test_or_audit_evaluated": false,
+  "prediction_clipping": false,
+  "environment": {
+    "python": "3.13.7",
+    "system": "Windows",
+    "numpy": "2.3.3",
+    "pytorch": "2.8.0+cpu",
+    "deepxde": "1.15.1",
+    "device": "cpu",
+    "model_dtype": "float32",
+    "torch_threads": 4
+  }
+}
